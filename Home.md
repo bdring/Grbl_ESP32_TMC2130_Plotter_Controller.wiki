@@ -2,7 +2,7 @@
 
 ## Firmware
 
-currently you need to use [this branch of the firmware](https://github.com/bdring/Grbl_Esp32/tree/TMC2130_Test). I hope to pull the feature into the master branch in the future.
+The [master branch of the firmware](https://github.com/bdring/Grbl_Esp32/tree/TMC2130_Test) now has TMC2130 support.
 
 ## Libraries
 
