@@ -1,6 +1,6 @@
 ## Getting Started
 
-The easiest way to get started is to use the existing CPU Map in cpu_map.h for this board named CPU_MAP_ESP32_TMC2130. Use that as the only CPU Map in config.h with #define CPU_MAP_ESP32_TMC2130
+The easiest way to get started is to use the existing CPU Map in cpu_map.h for this board named CPU_MAP_TMC2130_PEN.
 
 ### Advanced
 
