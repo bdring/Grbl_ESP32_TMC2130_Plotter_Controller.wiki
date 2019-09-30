@@ -6,7 +6,7 @@ The [master branch of the firmware](https://github.com/bdring/Grbl_Esp32/tree/TM
 
 ## Libraries
 
-This project uses the [TMC2130Stepper library](https://github.com/teemuatlut/TMC2130Stepper). You will need to install that in your Arduino IDE.
+This project uses the [TMCStepper library](https://github.com/teemuatlut/TMCStepper). You will need to install that in your Arduino IDE.
 
 ## TMC2130 Drivers
 
