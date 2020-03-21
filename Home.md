@@ -2,9 +2,9 @@
 
 ## Firmware
 
-Use the master branch of [Grbl_ESP32](https://github.com/bdring/Grbl_Esp32). Change `#define CPU_MAP_TEST_DRIVE` to `CPU_MAP_TMC2130_PEN` in the config.h file
+Use the master branch of [Grbl_ESP32](https://github.com/bdring/Grbl_Esp32).
 
-**Note:** Ignore this warning you might when compiling the firmware "_WARNING: library TMCStepper claims to run on avr architecture(s) and may be incompatible with your current board which runs on esp32 architecture(s)._" 
+Use the [tmc2130_pen.h](https://github.com/bdring/Grbl_Esp32/blob/master/Grbl_Esp32/Machines/tmc2130_pen.h) file as your machine definition file.
 
 ## Libraries
 
